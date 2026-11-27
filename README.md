@@ -2,7 +2,6 @@
 
 Tail-based trace sampling policies as a pure-Python library.
 
-[![Python](https://img.shields.io/pypi/pyversions/trysac-trace-sampling-policy)](https://pypi.org/project/trysac-trace-sampling-policy/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 `trysac-trace-sampling-policy` evaluates ordered keep rules over complete traces, with a
