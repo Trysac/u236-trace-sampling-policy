@@ -2,7 +2,6 @@
 
 Tail-based trace sampling policies as a pure-Python library.
 
-[![PyPI](https://img.shields.io/pypi/v/trysac-trace-sampling-policy)](https://pypi.org/project/trysac-trace-sampling-policy/)
 [![Python](https://img.shields.io/pypi/pyversions/trysac-trace-sampling-policy)](https://pypi.org/project/trysac-trace-sampling-policy/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
@@ -13,8 +12,10 @@ processor, using only the Python standard library.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-trace-sampling-policy
+pip install "git+https://github.com/Trysac/u236-trace-sampling-policy"
 ```
 
 Python 3.10 or later is required.
